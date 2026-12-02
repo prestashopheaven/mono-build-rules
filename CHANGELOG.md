@@ -2,6 +2,11 @@
 
 All packages of this monorepo share one version. Per package details: its own `CHANGELOG.md`.
 
+## 1.4.0
+
+- `build-rules-content`: DOCS-12, every module has a FAQ (`docs/content/<iso>/faq.json`), translated like the manual and
+  published into the FAQ module of the sales shop.
+
 ## 1.3.0
 
 - `build-rules-quality`: TST-15, sending and queue tests use public example URLs (`PublicHost` of build-testing-php)

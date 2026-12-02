@@ -144,6 +144,18 @@
         },
         {
             "type": "rule",
+            "id": "DOCS-12",
+            "marker": "T",
+            "stages": [
+                "content"
+            ],
+            "checks": [
+                "tool"
+            ],
+            "markdown": "- **DOCS-12 [T]** Elke module heeft een FAQ: `docs/content/<iso>/faq.json` (`items`: `id`, `question`, `answer`),\n  5-15 vragen die een winkelier stelt vóór de aankoop of bij het instellen (versies, multistore, thema's, page caches,\n  snelheid, verwijderen, wat er met de data gebeurt). `id` is een slug, gelijk in elke taal (de sleutel op de\n  verkoopwinkel). Antwoord in platte tekst: lege regel = nieuwe alinea, `**vet**`, regels met `- ` worden een lijst.\n  Geen URL's, e-mailadressen of telefoonnummers (REL-07), geen persoonsnamen en nooit AI noemen (sitetekst). Vertaald\n  in elke taal van `i18n.json` zoals de handleiding (`docs mark-translated <iso> faq`); `docs status` controleert het.\n  `publish shop` zet de FAQ in de FAQ-module van de verkoopwinkel (besluit George, 2026-12-02)."
+        },
+        {
+            "type": "rule",
             "id": "MKT-01",
             "marker": "T",
             "stages": [
