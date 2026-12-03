@@ -2,6 +2,11 @@
 
 All packages of this monorepo share one version. Per package details: its own `CHANGELOG.md`.
 
+## 1.5.0
+
+- `build-rules-quality`: TST-16, end-to-end acceptance tests in `tests/Integration/Acceptance/` for scenarios that need
+  a real shop or another module, written in the build stage.
+
 ## 1.4.0
 
 - `build-rules-content`: DOCS-12, every module has a FAQ (`docs/content/<iso>/faq.json`), translated like the manual and

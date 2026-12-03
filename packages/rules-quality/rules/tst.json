@@ -205,6 +205,18 @@
             "markdown": "- **TST-15** De testwinkels draaien op localhost, een host die nooit publiek is: een module die URL's naar buiten\n  stuurt (IndexNow, een feed, een sitemap-ping) slaat ze daar terecht over. Een integratietest van verzend- of\n  wachtrijgedrag op de eigen URL's van de testwinkel bewijst dus niets. Zet de URL's op een publiek voorbeeldhost met\n  `PrestaShopHeaven\\Build\\TestingPhp\\PublicHost` (`url()`, `urls()`; `www.example.org`) en controleer wat er verstuurd\n  wordt (met een opnemende client, nooit een echte aanroep), of houd de eigen host en controleer dat hij wordt\n  overgeslagen. Gevonden in `heavenbingindexnow` 1.0.0 (2026-11-18): meerdere tests slaagden vanzelf."
         },
         {
+            "type": "rule",
+            "id": "TST-16",
+            "marker": "",
+            "stages": [
+                "build"
+            ],
+            "checks": [
+                "review"
+            ],
+            "markdown": "- **TST-16** Elk acceptatiescenario (`spec.json > acceptance`) waarvan de \"then\" een echte winkel of een andere\n  module nodig heeft, krijgt in de build-stage een end-to-end-test in `tests/Integration/Acceptance/`, met het A-nummer\n  in de naam of de docblock van de testmethode (`testA7...`), vóór verify begint. Unit-tests met mocks bewijzen zo'n\n  scenario niet. Gevonden in `heavenblogtranscreator` 1.0.0 (2026-12-03): scenario's met de blogmodule werden pas in\n  verify echt getest."
+        },
+        {
             "type": "text",
             "markdown": "\nJavaScript en TypeScript (TST-20..29, uitwerking van TST-11; uitzondering voor derden: TST-27):\n"
         },
